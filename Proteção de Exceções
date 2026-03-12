@@ -1,0 +1,330 @@
+class Paciente {
+
+    private String nome;
+    private String cpf;
+    private String telefone;
+    private String genero;
+    private int idade;
+
+    public Paciente() {}
+
+    public Paciente(String nome, String cpf, String telefone, String genero, int idade) {
+        try {
+            this.nome = nome;
+            this.cpf = cpf;
+            this.telefone = telefone;
+            this.genero = genero;
+            this.idade = idade;
+        } catch (Exception e) {
+            this.nome = "Desconhecido";
+            this.cpf = "00000000000";
+            this.telefone = "000000000";
+            this.genero = "Nao informado";
+            this.idade = 0;
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public String getNome() { return nome; }
+    public String getCpf() { return cpf; }
+    public String getTelefone() { return telefone; }
+    public String getGenero() { return genero; }
+    public int getIdade() { return idade; }
+
+    public void setNome(String nome) {
+        try {
+            this.nome = nome;
+        } catch (Exception e) {
+            this.nome = "Desconhecido";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setCpf(String cpf) {
+        try {
+            this.cpf = cpf;
+        } catch (Exception e) {
+            this.cpf = "00000000000";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setTelefone(String telefone) {
+        try {
+            this.telefone = telefone;
+        } catch (Exception e) {
+            this.telefone = "000000000";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setGenero(String genero) {
+        try {
+            this.genero = genero;
+        } catch (Exception e) {
+            this.genero = "Nao informado";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setIdade(int idade) {
+        try {
+            this.idade = idade;
+        } catch (Exception e) {
+            this.idade = 0;
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void cadastrar() {
+        System.out.println("Paciente cadastrado com sucesso.");
+    }
+
+    public void consultar() {
+        System.out.println("Consultando dados do paciente...");
+    }
+
+    public void mostrar() {
+        System.out.println("Paciente:");
+        System.out.println("Nome: " + nome);
+        System.out.println("CPF: " + cpf);
+        System.out.println("Telefone: " + telefone);
+        System.out.println("Gênero: " + genero);
+        System.out.println("Idade: " + idade);
+        System.out.println("---------------------------");
+    }
+}
+
+class Medico {
+
+    private String nome;
+    private String crm;
+    private String telefone;
+    private String especialidade;
+    private String senha;
+
+    public Medico() {}
+
+    public Medico(String nome, String crm, String telefone, String especialidade, String senha) {
+        try {
+            this.nome = nome;
+            this.crm = crm;
+            this.telefone = telefone;
+            this.especialidade = especialidade;
+            this.senha = senha;
+        } catch (Exception e) {
+            this.nome = "Desconhecido";
+            this.crm = "0000";
+            this.telefone = "000000000";
+            this.especialidade = "Nao informada";
+            this.senha = "123";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public String getNome() { return nome; }
+    public String getCrm() { return crm; }
+    public String getTelefone() { return telefone; }
+    public String getEspecialidade() { return especialidade; }
+    public String getSenha() { return senha; }
+
+    public void setNome(String nome) {
+        try {
+            this.nome = nome;
+        } catch (Exception e) {
+            this.nome = "Desconhecido";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setCrm(String crm) {
+        try {
+            this.crm = crm;
+        } catch (Exception e) {
+            this.crm = "0000";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setTelefone(String telefone) {
+        try {
+            this.telefone = telefone;
+        } catch (Exception e) {
+            this.telefone = "000000000";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setEspecialidade(String especialidade) {
+        try {
+            this.especialidade = especialidade;
+        } catch (Exception e) {
+            this.especialidade = "Nao informada";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setSenha(String senha) {
+        try {
+            this.senha = senha;
+        } catch (Exception e) {
+            this.senha = "123";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void acessar() {
+        System.out.println("Médico acessando sistema...");
+    }
+
+    public void mostrar() {
+        System.out.println("Medico:");
+        System.out.println("Nome: " + nome);
+        System.out.println("CRM: " + crm);
+        System.out.println("Telefone: " + telefone);
+        System.out.println("Especialidade: " + especialidade);
+        System.out.println("---------------------------");
+    }
+}
+
+class Recepcionista {
+
+    private String nome;
+    private String cpf;
+    private String telefone;
+    private String senha;
+
+    public Recepcionista() {}
+
+    public Recepcionista(String nome, String cpf, String telefone, String senha) {
+        try {
+            this.nome = nome;
+            this.cpf = cpf;
+            this.telefone = telefone;
+            this.senha = senha;
+        } catch (Exception e) {
+            this.nome = "Desconhecido";
+            this.cpf = "00000000000";
+            this.telefone = "000000000";
+            this.senha = "123";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public String getNome() { return nome; }
+    public String getCpf() { return cpf; }
+    public String getTelefone() { return telefone; }
+    public String getSenha() { return senha; }
+
+    public void setNome(String nome) {
+        try {
+            this.nome = nome;
+        } catch (Exception e) {
+            this.nome = "Desconhecido";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setCpf(String cpf) {
+        try {
+            this.cpf = cpf;
+        } catch (Exception e) {
+            this.cpf = "00000000000";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setTelefone(String telefone) {
+        try {
+            this.telefone = telefone;
+        } catch (Exception e) {
+            this.telefone = "000000000";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void setSenha(String senha) {
+        try {
+            this.senha = senha;
+        } catch (Exception e) {
+            this.senha = "123";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void acessar() {
+        System.out.println("Recepcionista acessando sistema...");
+    }
+
+    public void mostrar() {
+        System.out.println("Recepcionista:");
+        System.out.println("Nome: " + nome);
+        System.out.println("CPF: " + cpf);
+        System.out.println("Telefone: " + telefone);
+        System.out.println("---------------------------");
+    }
+}
+
+class Agenda {
+
+    private String data;
+    private String hora;
+    private Medico medico;
+    private Paciente paciente;
+
+    public Agenda() {}
+
+    public Agenda(String data, String hora, Medico medico, Paciente paciente) {
+        try {
+            this.data = data;
+            this.hora = hora;
+            this.medico = medico;
+            this.paciente = paciente;
+        } catch (Exception e) {
+            this.data = "00/00/0000";
+            this.hora = "00:00";
+            this.medico = new Medico();
+            this.paciente = new Paciente();
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+
+    public void mostrar() {
+        System.out.println("Agenda:");
+        System.out.println("Data: " + data);
+        System.out.println("Hora: " + hora);
+        medico.mostrar();
+        paciente.mostrar();
+    }
+}
+
+class Consulta {
+
+    private String data;
+    private String hora;
+    private Medico medico;
+    private Paciente paciente;
+    private String motivo;
+    private String historico;
+
+    public Consulta() {}
+
+    public Consulta(String data, String hora, Medico medico, Paciente paciente, String motivo, String historico) {
+        try {
+            this.data = data;
+            this.hora = hora;
+            this.medico = medico;
+            this.paciente = paciente;
+            this.motivo = motivo;
+            this.historico = historico;
+        } catch (Exception e) {
+            this.data = "00/00/0000";
+            this.hora = "00:00";
+            this.medico = new Medico();
+            this.paciente = new Paciente();
+            this.motivo = "Nao informado";
+            this.historico = "Nao informado";
+            System.out.println("Ocorreu uma exceção – Valores padrões definidos");
+        }
+    }
+}
